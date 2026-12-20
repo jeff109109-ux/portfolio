@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="范哲瀚的設計作品集">
+<title>范哲瀚 — Design Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  ::selection { background: #171717; color: #fff; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+</style>
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home" aria-label="首頁">CF<span>.</span></a>
+  <nav aria-label="網站導覽"><a href="#home">首頁</a><a href="#work">作品</a><a href="#about">關於</a><a href="#contact">聯絡</a></nav>
+  <button type="button" id="effects" class="effect-toggle" aria-pressed="true">游標 <span>ON</span></button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-left">
+    <p class="eyebrow">CHE-HAN FAN / 2026</p>
+    <h1>DESIGN<br><span>PORTFOLIO.</span></h1>
+    <div class="hero-bottom"><p class="intro"><strong>范哲瀚</strong><br>銘傳大學商業設計系<br>平面設計、排版與數位視覺</p><a class="explore" href="#work">探索作品 <span>↓</span></a></div>
+  </div>
+  <div class="hero-portrait">
+    <img src="image/profile.webp" alt="范哲瀚在海邊夕陽下的個人照片" width="1232" height="1536" fetchpriority="high">
+    <div class="portrait-glow" aria-hidden="true"></div>
+  </div>
+</section>
+<section class="work section" id="work">
+  <div class="work-heading"><div><p class="eyebrow">SELECTED WORKS</p><h2>作品選集</h2></div><p class="count" id="count" aria-live="polite">09 件作品</p></div>
+  <div class="filters" role="group" aria-label="作品分類">
+    <button type="button" class="active" data-filter="all" aria-pressed="true">全部</button>
+    <button type="button" data-filter="sketch" aria-pressed="false">素描</button>
+    <button type="button" data-filter="commercial" aria-pressed="false">商業廣告</button>
+    <button type="button" data-filter="digital" aria-pressed="false">電腦繪圖</button>
+    <button type="button" data-filter="crayon" aria-pressed="false">蠟筆作品</button>
+    <button type="button" data-filter="personal" aria-pressed="false">課外作品</button>
+  </div>
+  <div class="grid">
+<!-- 作品 01：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="sketch" data-number="01" data-label="素描" data-en="SKETCH">
+  <button type="button" class="project-open" aria-label="查看作品 01：素描">
+    <div class="thumb"><img src="image/project01.jpg" alt="作品 01：素描" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">01</span><div><strong>素描</strong><small>SKETCH</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>由羅馬夫人石膏像為基底，左半邊撕裂的部分是對羅馬夫人樣貌的猜測，以虛實交錯的構想為出發點。</p>
+<p>過程中經過許多次修改，尤其是需要切割的部分，因為害怕割了之後達不到自己預期的效果，所以遲遲不敢動手，但我認為如果不做出改變，這就只是平平無奇的一張素描。</p>
+  </div>
+</article>
+<!-- 作品 02：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="sketch" data-number="02" data-label="素描" data-en="SKETCH">
+  <button type="button" class="project-open" aria-label="查看作品 02：素描">
+    <div class="thumb"><img src="image/project02.jpg" alt="作品 02：素描" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">02</span><div><strong>素描</strong><small>SKETCH</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>本作品以代針筆的交叉排線技法，模仿古典雕塑的厚重感和陰影層次，也是我首次使用代針筆創作，未來也希望在這方面多加著墨。</p>
+<p>創作的核心思想，是想要探討人類文明產生的垃圾對自然生態與文明本身的危害；從左至右分別對應塑膠袋、飲料罐、空氣汙染、塑膠瓶、塑膠吸管，用以上對比來體現人類正被自己創造的廢棄物層層圍困。</p>
+  </div>
+</article>
+<!-- 作品 03：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="sketch" data-number="03" data-label="素描" data-en="SKETCH">
+  <button type="button" class="project-open" aria-label="查看作品 03：素描">
+    <div class="thumb"><img src="image/project03.jpg" alt="作品 03：素描" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">03</span><div><strong>素描</strong><small>SKETCH</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>這個雙拼作品以「日常」為主題，將生活中常使用、陪伴我度過不同時光的物品結合。</p>
+<p>左側代表了娛樂與放鬆，是放學後短暫的放鬆時間；右側則是代表著創作的工具。我想表達的是生活不僅僅是只有工作，在課餘時間也要讓自己好好放鬆，「該學習的時候認真的學，該玩的時候用力的玩」，是我一直以來的處事風格。</p>
+<p>這次的創作讓我重新好好審視生活中被我忽略的物品，這些看似平凡的小東西，其實默默地支撐著我的日常。畫的過程中，我發現即便是簡單的線條與黑白色調，也能透過光影與細節，表現出物品的質感與重量。這讓我體會到觀察與耐心是創作中不可或缺的一部分。</p>
+  </div>
+</article>
+<!-- 作品 04：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="commercial" data-number="04" data-label="商業廣告" data-en="COMMERCIAL DESIGN">
+  <button type="button" class="project-open" aria-label="查看作品 04：商業廣告">
+    <div class="thumb"><img src="image/project04.jpg" alt="作品 04：商業廣告" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">04</span><div><strong>商業廣告</strong><small>COMMERCIAL DESIGN</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>以比喻形式將 Dyson 吸塵器吸頭化作為盤旋空中的 UFO，透過「外星綁架」的情境暗示產品吸力強大的形象。</p>
+<p>在版面配置上，將吸頭置於頂端 1/5 處營造權威感，並搭配梯形放射狀的光束涵蓋中央 60% 的垂直空間，引導視覺由下往上移動，直觀傳達「強勁吸取」的物理動態。</p>
+<p>此外，左右兩側的大面積負空間有效避免畫面擁擠，讓中央漂浮的牛隻與斑點成為視覺焦點，在展現荒謬創意的同時，透過極其真實的產品材質細節支撐起 Dyson 精品家電的質感與「不留一粒微塵」的品牌承諾。</p>
+  </div>
+</article>
+<!-- 作品 05：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="digital" data-number="05" data-label="電腦繪圖" data-en="DIGITAL ART">
+  <button type="button" class="project-open" aria-label="查看作品 05：電腦繪圖">
+    <div class="thumb"><img src="image/project05.webp" alt="作品 05：電腦繪圖" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">05</span><div><strong>電腦繪圖</strong><small>DIGITAL ART</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>這個產品圖我用了比較乾淨的構圖，沒有任何的文字和介紹，只用一些素材來點綴包裝本身，結合背景的乳牛，讓人一看到就聯想到新鮮、健康，且無添加物。</p>
+  </div>
+</article>
+<!-- 作品 06：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="digital" data-number="06" data-label="電腦繪圖" data-en="DIGITAL ART">
+  <button type="button" class="project-open" aria-label="查看作品 06：電腦繪圖">
+    <div class="thumb"><img src="image/project06.webp" alt="作品 06：電腦繪圖" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">06</span><div><strong>電腦繪圖</strong><small>DIGITAL ART</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>喜歡很荒誕或奇幻的元素，所以這張圖我把動物、太陽擬人化，也融入一些卡通人物和潮牌的商標在裡面，想藉由這些組合營造出像夢境一樣，奇幻又搞笑的氛圍。</p>
+  </div>
+</article>
+<!-- 作品 07：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="digital" data-number="07" data-label="電腦繪圖" data-en="DIGITAL ART">
+  <button type="button" class="project-open" aria-label="查看作品 07：電腦繪圖">
+    <div class="thumb"><img src="image/project07.webp" alt="作品 07：電腦繪圖" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">07</span><div><strong>電腦繪圖</strong><small>DIGITAL ART</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>這個作品展現出我喜愛的風格，由金魚頭管家擔任主角，後面的紫色人頭是一個奇幻世界的大門，而金魚頭在誠摯的邀請人們進入未知的空間。</p>
+  </div>
+</article>
+<!-- 作品 08：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="crayon" data-number="08" data-label="蠟筆作品" data-en="CRAYON">
+  <button type="button" class="project-open" aria-label="查看作品 08：蠟筆作品">
+    <div class="thumb"><img src="image/project08.jpg" alt="作品 08：蠟筆作品" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">08</span><div><strong>蠟筆作品</strong><small>CRAYON</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>這次的作品以單一藍色蠟筆進行創作，透過筆觸的疏密與力道的控制，呈現玩偶的立體感和柔軟質感。我想嘗試在不使用多種色彩的情況下，單靠深淺變化與光影表現，讓畫面更有層次。</p>
+  </div>
+</article>
+<!-- 作品 09：可修改下方 concept 區塊的創作理念 -->
+<article class="card" data-category="personal" data-number="09" data-label="課外作品" data-en="PERSONAL WORK">
+  <button type="button" class="project-open" aria-label="查看作品 09：課外作品">
+    <div class="thumb"><img src="image/project09.jpg" alt="作品 09：課外作品" loading="lazy"><span class="view-icon" aria-hidden="true">↗</span></div>
+    <div class="card-caption"><span class="card-number">09</span><div><strong>課外作品</strong><small>PERSONAL WORK</small></div><span class="card-arrow" aria-hidden="true">↗</span></div>
+  </button>
+  <div class="concept" hidden>
+<p>這是我在大一上學期利用課餘時間創作的作品。一直以來我都很喜歡日本文化，尤其是武士，不只是因為帥氣的外表，更是因為武士道強調忠誠、榮譽、勇氣、克己的精神。</p>
+<p>在創作期間遇到最大的挑戰是選色以及對色鉛筆力道的控制，稍有不小心就會在紙上留下不能抹去的深痕，從而影響整張圖的美觀，這也是我在創作過程中學到的一門大學問。</p>
+  </div>
+</article>
+  </div>
+</section>
+<section class="about section" id="about">
+  <div><p class="eyebrow">ABOUT ME</p><h2>關於我</h2></div>
+  <div><h3>范哲瀚 <span>CHE-HAN FAN</span></h3><p>目前就讀於銘傳大學桃園校區商業設計系，喜歡平面設計、排版與數位視覺。透過不同媒材的練習與個人創作，我持續探索圖像、構成與視覺表現的可能性。</p></div>
+</section>
+<section class="contact section" id="contact"><div><p class="eyebrow" style="color:#aaa">CONTACT</p><h2>聯絡我</h2></div><div class="contact-actions"><a class="email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jeff109109%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="開啟 Gmail，寄信給 jeff109109@gmail.com">jeff109109@gmail.com <span>↗</span></a><div class="mail-options"><a class="gmail-compose" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jeff109109%40gmail.com" target="_blank" rel="noopener noreferrer">使用 Gmail 寄信 ↗</a><a class="mail-fallback" href="mailto:jeff109109@gmail.com">使用其他郵件程式 ↗</a></div></div></section>
+</main>
+<footer><a class="logo" href="#home">CF<span>.</span></a><p>© 2026 CHE-HAN FAN</p><a href="#home">回到頂端 ↑</a></footer>
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="dialog-head"><span id="modalTitle"></span><button type="button" id="close" aria-label="關閉作品">×</button></div>
+  <div class="dialog-body"><div class="modal-image"><img id="modalImg" alt=""></div><div class="modal-text"><p class="eyebrow">DESIGN CONCEPT</p><h2>創作理念</h2><div id="modalConcept"></div><a id="original" target="_blank" rel="noopener">查看原始圖片 ↗</a></div></div>
+  <div class="dialog-foot"><button id="prev" type="button">← 上一件</button><span id="modalCount"></span><button id="next" type="button">下一件 →</button></div>
+</dialog>
+<!-- 六個由大到小的空心圓環，跟隨滑鼠移動 -->
+<div id="lens" aria-hidden="true">
+  <i class="cursor-ring" style="--size:38px"></i>
+  <i class="cursor-ring" style="--size:30px"></i>
+  <i class="cursor-ring" style="--size:23px"></i>
+  <i class="cursor-ring" style="--size:17px"></i>
+  <i class="cursor-ring" style="--size:11px"></i>
+  <i class="cursor-ring" style="--size:6px"></i>
+  <i class="cursor-dot"></i>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
